@@ -1,0 +1,45 @@
+{
+  "endpoint": "POST /api/neuro/phase  → 200 OK",
+  "response_body": {
+    "phase": {
+      "ct": 6.3,
+      "ct_label": "CT6-8 — Cortisol peak window",
+      "local_time_anchor": "14:20",
+      "confidence": 0.81,
+      "confidence_breakdown": {
+        "consistency_score": 0.85,
+        "data_density": "high",
+        "variance_score": 0.42
+      },
+      "source": "oura"
+    },
+    "next_transition": {
+      "ct": 8.0,
+      "description": "Mid-morning peak transitioning to afternoon plateau",
+      "local_time": "16:20"
+    },
+    "curve": [
+      { "hour":  0, "ct": 16.5, "alertness_index": 0.18, "label": "Late-night trough" },
+      { "hour":  3, "ct": 19.5, "alertness_index": 0.09, "label": "Body-temp minimum" },
+      { "hour":  6, "ct": 22.5, "alertness_index": 0.21, "label": "Cortisol awakening response" },
+      { "hour":  9, "ct":  1.5, "alertness_index": 0.62, "label": "Morning rise" },
+      { "hour": 12, "ct":  4.5, "alertness_index": 0.84, "label": "Late-morning plateau" },
+      { "hour": 14, "ct":  6.3, "alertness_index": 0.91, "label": "Cortisol peak window" },
+      { "hour": 16, "ct":  8.5, "alertness_index": 0.78, "label": "Afternoon plateau" },
+      { "hour": 18, "ct": 10.5, "alertness_index": 0.69, "label": "Evening alertness" },
+      { "hour": 21, "ct": 13.5, "alertness_index": 0.41, "label": "DLMO window" },
+      { "hour": 23, "ct": 15.5, "alertness_index": 0.24, "label": "Sleep-onset gate" }
+    ],
+    "metadata": {
+      "timezone": "Asia/Ho_Chi_Minh",
+      "model_version": "1.0",
+      "computed_at": "2026-04-18T07:20:00Z"
+    }
+  },
+  "interpretation_notes": [
+    "ct is the subject's internal circadian time at the moment of computation.",
+    "local_time_anchor maps that internal phase back to the wall clock.",
+    "confidence is a single-number summary; consumers should always read confidence_breakdown for the structured signal.",
+    "alertness_index is a normalised 0..1 scalar suitable for thresholding (e.g. trading circuit-breaker refuses entries when alertness_index < 0.4)."
+  ]
+}

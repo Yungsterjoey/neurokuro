@@ -1,0 +1,21 @@
+{
+  "endpoint": "POST /api/neuro/phase",
+  "auth": "Bearer <session-token>",
+  "headers": { "Content-Type": "application/json" },
+  "body": {
+    "sleepOnset": "2026-04-17T23:15:00+07:00",
+    "wakeTime":   "2026-04-18T07:05:00+07:00",
+    "timezone":   "Asia/Ho_Chi_Minh",
+    "source":     "oura",
+    "history": [
+      { "sleepOnset": "2026-04-16T23:30:00+07:00", "wakeTime": "2026-04-17T07:10:00+07:00" },
+      { "sleepOnset": "2026-04-15T23:05:00+07:00", "wakeTime": "2026-04-16T06:55:00+07:00" },
+      { "sleepOnset": "2026-04-14T23:20:00+07:00", "wakeTime": "2026-04-15T07:00:00+07:00" }
+    ],
+    "age": 32
+  },
+  "notes": [
+    "history is optional; with no history, data_density falls to 'manual' and the chronotype prior dominates.",
+    "source tag is descriptive — it does not change the model, but is recorded in the audit trail."
+  ]
+}
