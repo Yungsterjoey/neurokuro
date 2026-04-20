@@ -1,4 +1,4 @@
-# NeuroKURO — Validation
+# NeuroKURO: Validation
 
 This document records the validation methodology, datasets, and results
 for **NeuroKURO v1.0**. The numbers in this file are *ground truth*:
@@ -9,7 +9,7 @@ validation harness on the same datasets at the same model version.
 
 ## 1. Datasets
 
-### 1.1 MMASH — Multilevel Monitoring of Activity and Sleep in Healthy people
+### 1.1 MMASH: Multilevel Monitoring of Activity and Sleep in Healthy people
 
 - **N:** 20 subjects
 - **Population:** healthy adult males
@@ -18,7 +18,7 @@ validation harness on the same datasets at the same model version.
 - **Public:** PhysioNet
 - **Why it matters:** clean within-subject reference. Tight, low-noise.
 
-### 1.2 SANDD — Sleep and Naps Daytime Dataset
+### 1.2 SANDD: Sleep and Naps Daytime Dataset
 
 - **N:** 368 subjects
 - **Population:** broader demographic, free-living conditions
@@ -43,8 +43,8 @@ For each subject:
    MMASH, age-corrected MSF for SANDD).
 5. Record absolute error in hours; aggregate per-dataset MAE.
 
-The full mathematical derivation underlying the model — the
-**gain-weighted phase correction** with chronotype priors — is
+The full mathematical derivation underlying the model (the
+**gain-weighted phase correction** with chronotype priors) is
 described in [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ---

@@ -3,7 +3,7 @@
   "response_body": {
     "phase": {
       "ct": 6.3,
-      "ct_label": "CT6-8 — Cortisol peak window",
+      "ct_label": "CT6-8 Cortisol peak window",
       "local_time_anchor": "14:20",
       "confidence": 0.81,
       "confidence_breakdown": {

@@ -1,4 +1,4 @@
-# NeuroKURO — Architecture
+# NeuroKURO: Architecture
 
 NeuroKURO v1.0 is a single-file, deterministic phase-reconstruction
 model. It has no learned weights and no opaque tensors; every output is
@@ -36,7 +36,7 @@ Everything else is derived.
 
 ## 3. The pipeline
 
-### 3.1 MSF — mid-sleep on free days
+### 3.1 MSF: mid-sleep on free days
 
 The first transform is the **mid-sleep function** (MSF). This is a
 chronotype proxy used widely in chronobiology: the midpoint of the
@@ -71,11 +71,11 @@ falls.
 
 Every phase estimate ships with a structured confidence object:
 
-- **`consistency_score`** — how steady this subject's recent sleep
+- **`consistency_score`**: how steady this subject's recent sleep
   schedule has been. Higher is better.
-- **`data_density`** — `high` / `medium` / `manual`, reflecting both
+- **`data_density`**: `high` / `medium` / `manual`, reflecting both
   the amount of input data and its provenance.
-- **`variance_score`** — a normalised standard deviation of recent
+- **`variance_score`**: a normalised standard deviation of recent
   sleep midpoints. High variance is a warning that this estimate
   should be treated as a soft prior, not a hard reading.
 
@@ -115,7 +115,7 @@ The biology is on the model's side. Mid-sleep on free days is a
 remarkably stable proxy for an individual's underlying phase: it
 correlates strongly with DLMO under controlled conditions, and the
 correlation survives the move to free-living data. The novelty here
-is not the existence of that correlation — it is the *gain-weighted
+is not the existence of that correlation; it is the *gain-weighted
 correction*, which lets the engine produce sub-20-minute MAE estimates
 on free-living populations where naive mid-sleep models score in the
 30–60 minute range.

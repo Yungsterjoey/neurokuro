@@ -16,6 +16,6 @@
   },
   "notes": [
     "history is optional; with no history, data_density falls to 'manual' and the chronotype prior dominates.",
-    "source tag is descriptive — it does not change the model, but is recorded in the audit trail."
+    "source tag is descriptive; it does not change the model, but is recorded in the audit trail."
   ]
 }

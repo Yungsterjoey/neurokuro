@@ -1,9 +1,9 @@
 # NeuroKURO
 
-**Circadian Phase Reconstruction Engine — v1.0**
+**Circadian Phase Reconstruction Engine v1.0**
 
 NeuroKURO reconstructs an individual's circadian phase from their sleep
-schedule, with state-of-the-art accuracy and **without requiring any
+schedule, with sub-20-minute MAE on public datasets and **without any
 wearable hardware**. It returns a continuous circadian time (CT) value,
 a labelled phase window, an alertness curve over the next 24 hours, and
 a graded confidence score.
@@ -32,7 +32,7 @@ distributions are described in [VALIDATION.md](VALIDATION.md).
 - **Author / PI:** Henry George Lowe-Sevilla
 - **ORCID:** [0009-0006-4864-9740](https://orcid.org/0009-0006-4864-9740)
 - **Preprint (Zenodo DOI):** [zenodo.org/records/18869320](https://zenodo.org/records/18869320)
-- **Manuscript (under review):** *Journal of Sleep Research* — submission ref **JSR-03-26-0011**
+- **Manuscript (under review):** *Journal of Sleep Research*, submission ref **JSR-03-26-0011**
 - **Patent:** IP Australia provisional, filed **2 April 2026**
 - **Affiliation:** KURO Technologies (ABN 45 340 322 909), Da Nang, Vietnam
 
@@ -47,7 +47,7 @@ chronotype source), NeuroKURO returns:
 {
   "phase": {
     "ct": 6.3,
-    "ct_label": "CT6-8 — Cortisol peak window",
+    "ct_label": "CT6-8 Cortisol peak window",
     "local_time_anchor": "14:20",
     "confidence": 0.81,
     "confidence_breakdown": {
@@ -83,7 +83,7 @@ See [examples/](examples/) for full input and output specimens.
 Circadian phase is the most under-instrumented variable in human
 biology. Wearables can estimate it with bespoke spectral hardware, but
 there is a population-scale opportunity to derive a useful estimate
-from sleep alone — which is universally observable, ethically clean,
+from sleep alone, which is universally observable, ethically clean,
 and already self-reported by every fitness app, phone, and smart bed.
 
 NeuroKURO closes that gap with an MAE under 20 minutes on validated
