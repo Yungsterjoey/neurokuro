@@ -78,37 +78,6 @@ See [examples/](examples/) for full input and output specimens.
 
 ---
 
-## The reference dashboard
-
-NeuroKURO ships with a reference web surface — a glass-material dashboard
-that consumes the engine's output directly. It is the canonical example
-of how to render a phase estimate to a non-technical user.
-
-The conversational layer ("KURO-1") presents each model response in three
-visually distinct slots: the **verdict** (one short anchor sentence with
-the named phase, alertness number, and time-to-next-transition), the
-**implication** (one body sentence on what the phase means in practice),
-and the **constraint** (one advisory line on what to avoid). The four
-biological phases — *Rising / Peak / Winding Down / Overnight Repair* —
-render inline as Pokédex-style type pills carrying each phase's
-circadian colour signature; tapping a pill opens a classification panel
-with the window, biological state paragraph, stat bars, and the next
-predicted transition.
-
-Substantive claims in the constraint slot can be expanded via a "Show
-explanation" toggle that pulls a three-bullet RAG-backed substantiation
-panel from the chronopharmacology layer, ending with a source-basis
-footer (`MAE 0.31h, N=368`). The interface is honest about being a
-reconstruction; nothing is hidden behind a wellness gloss.
-
-The dashboard's atmospheric tint shifts with the user's current phase —
-amber in the rising window, blue at peak, periwinkle in the wind-down,
-indigo overnight. The aesthetic is taxonomic precision (Sugimori),
-clinical honesty as design language (Ripps), and an alchemical
-temperament line per phase (Mercury / Gold / Silver / Lead).
-
----
-
 ## Why it exists
 
 Circadian phase is the most under-instrumented variable in human
